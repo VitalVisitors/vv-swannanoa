@@ -1,0 +1,6 @@
+Sample birdsong on this kiosk. Each clip is a four-second excerpt, trimmed and levelled, from an iNaturalist recording.
+
+Carolina Chickadee: Evan M. Raskin, http://www.inaturalist.org/observations/1341126, CC BY 4.0
+Eastern Towhee: Evan M. Raskin, http://www.inaturalist.org/observations/765344, CC BY 4.0
+Carolina Wren: Evan M. Raskin, http://www.inaturalist.org/observations/1341125, CC BY 4.0
+Tufted Titmouse: Evan M. Raskin, http://www.inaturalist.org/observations/1338553, CC BY 4.0

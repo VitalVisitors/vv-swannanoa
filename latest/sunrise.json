@@ -1,11 +1,13 @@
 {
- "date": "2027-01-01",
- "sunrise": "07:38",
- "frames": 4,
+ "date": "2027-01-02",
+ "sunrise": "07:39",
+ "frames": 6,
  "times": [
   "07:20",
-  "07:25",
-  "07:40",
+  "07:45",
+  "07:55",
+  "08:10",
+  "08:25",
   "08:40"
  ],
  "place": "Purchase Knob, Great Smoky Mountains",
